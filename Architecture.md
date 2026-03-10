@@ -1,51 +1,52 @@
-**App.Domain**
-  Entities
-  Enums
-  ValueObjects
+### **CMS.Domain**
+*   Entities
+*   Enums
+*   ValueObjects
 
-**App.Application**
-  Interfaces
-  Services
-  UseCases
-  DTOs
-  Validators
-  Common
-    ViewModels
-      ViewModelBase.cs         // only if UI-agnostic
-      PaginationViewModel.cs   // only if UI-agnostic
-    Commands
-      IAsyncCommand.cs
-    State
-      CartState.cs
-      SessionState.cs
+### **CMS.Application**
+*   Interfaces
+*   Services
+*   UseCases
+*   DTOs
+*   Validators
+*   Common
+*   ViewModels
+     * ViewModelBase.cs         // _only if UI-agnostic_
+     * PaginationViewModel.cs   // _only if UI-agnostic_
+*   Commands
+      * IAsyncCommand.cs
+* State
+     * CartState.cs
+     * SessionState.cs
 
-**App.Infrastructure**
-  Persistence
-  Repositories
-  ExternalServices
 
-**App.Server**
-  Api
-  Endpoints
-  Controllers
+### **CMS.Infrastructure**
+  * Persistence
+  * Repositories
+  * ExternalServices
 
-**App.WPF.Shared**
-  Converters
-  Behaviors
-  Controls
-  Themes
-  Navigation
-  Dialogs
-  ViewModels
-    WpfViewModelBase.cs        // if this uses WPF-specific behavior
-    ShellViewModelBase.cs      // shared only if both apps use it
+### **CMS.Server**
+  * Api
+  * Endpoints
+  * Controllers
 
-**App.WPF.Admin**
-  Views
-  ViewModels
-  Resources
+### **CMS.WPF.Shared**
+  * Converters
+*   Behaviors
+*   Controls
+*   Themes
+*   Navigation
+*   Dialogs
+*   ViewModels
+    * WpfViewModelBase.cs        // _if this uses WPF-specific behavior_
+    * ShellViewModelBase.cs      // _shared only if both apps use it_
 
-**App.WPF.Customer**
-  Views
-  ViewModels
-  Resources
+### **CMS.WPF.Admin**
+  * Views
+*   ViewModels
+*   Resources
+
+### **CMS.WPF.Customer**
+  * Views
+*   ViewModels
+*   Resources
